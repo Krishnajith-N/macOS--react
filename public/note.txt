@@ -1,0 +1,108 @@
+/**
+ * @file: profile.config.ts
+ * @author: Krishnajith N
+ * @summary: Entry-level Web Developer passionate about building responsive full-stack web applications.
+ */
+
+// --------------------------------------------------
+// 1. CORE DEPENDENCIES & SKILLS
+// --------------------------------------------------
+
+const TECH_STACK = {
+  frontend: [
+    "React.js",     // Strong
+    "HTML",         // Strong
+    "CSS",          // Strong
+    "JavaScript",   // Strong
+    "TailwindCSS",  // Good
+  ],
+  backend: [
+    "Node.js",      // Good
+    "Express.js",   // Good
+    "MongoDB",      // Good
+    "MySQL",        // Good
+  ],
+  tools: ["Git", "GitHub", "Linux", "VS Code"]
+};
+
+// --------------------------------------------------
+// 2. EXPERIENCE LOG (Reverse Chronological)
+// --------------------------------------------------
+
+class ProfessionalHistory {
+  
+  /** * CURRENT STATUS
+   * @period 2025 - Present 
+   */
+  public async Independent_Projects(): Promise<Impact> {
+    const role = "Entry-Level Web Developer";
+    
+    // Key Work
+    const optimized = "Built responsive full-stack MERN applications";
+    const latencyReduction = "Improved UI responsiveness using React state optimization";
+    
+    const leadership = "Handled complete project development lifecycle independently";
+    const architecture = "Frontend (React) + Backend (Node/Express) + Database (MongoDB)";
+    
+    return { role, optimized, architecture, leadership };
+  }
+
+  /** * PROJECT PHASE
+   * @period 2023 - 2025
+   */
+  public Academic_Development(): void {
+    this.role = "Student Developer";
+    this.focus = "Full-Stack Web Development & Responsive UI";
+    
+    // Built Todo List app using React + Tailwind
+    // Developed Hospital Management System (MERN Stack)
+    // Created Static Website Clones using HTML/CSS/JS
+    // Built MacOS-style Portfolio using React
+  }
+}
+
+// --------------------------------------------------
+// 3. COMPETITIVE ACHIEVEMENTS
+// --------------------------------------------------
+
+interface HackathonWin {
+  rank: number;
+  event: string;
+  project: string;
+}
+
+const trophyCabinet: HackathonWin[] = [
+  {
+    rank: 1,
+    event: "Full Stack MERN + GenAI Cohort",
+    project: "Completed intensive training in MERN stack development",
+  },
+  {
+    rank: 2,
+    event: "Python One Week Internship",
+    project: "Hands-on training in Python programming & development basics",
+  }
+];
+
+// --------------------------------------------------
+// 4. ACADEMIC BACKGROUND
+// --------------------------------------------------
+
+const education = new Map<string, string>([
+  ["Jawaharlal College of Engineering and Technology", "B.Tech Computer Science & Engineering (2021 - 2025)"],
+  ["A.K.N.M.A.M HSS Kattukulam", "Higher Secondary Education (2019 - 2021)"]
+]);
+
+export default new ProfessionalHistory();
+
+
+```bash
+# TERMINAL OUTPUT
+# ---------------------------------------
+$ user --status
+> Name: Krishnajith N
+> Status: Open to Entry-Level Web Developer Roles
+> Location: India / Remote
+> Focus: MERN Stack Development
+> Loading Assets... [||||||||||] 100%
+> Ready.

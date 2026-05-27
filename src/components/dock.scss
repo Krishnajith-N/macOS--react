@@ -1,0 +1,72 @@
+.dock{
+    display: flex;
+    
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    bottom: 1rem;
+    left: 50%;/*this will position the dock in the center of the screen*/
+    transform: translateX(-50%); /* this will center the dock horizontally*/
+    background-color: rgba(147, 146, 146, 0.373);
+    border-radius: 0.4rem;
+    // border: white solid 0.5px;
+    gap: 0.75rem;
+    padding-inline: 0.75rem;
+    padding-block: 0.75rem;
+    backdrop-filter: blur(5px);
+   
+}
+.dock:hover{
+    gap: 1rem;
+}
+.icon{
+    padding: 0.65rem;
+    border-radius: 0.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    //  background-color: black;
+    aspect-ratio: 1/1; // this will make the icons square
+    width: 2.75rem;
+    height: 2.75rem;
+    transition: all 0.3s cubic-bezier(0.19, 1, 0.22, 1);
+}
+// .finder{
+//     height: 2.5rem;
+//     width: 3.5rem;
+// }
+
+.github{
+    background-color: black;
+
+}
+.note{
+   background: linear-gradient(to bottom,orangered ,rgb(255,153,28));
+}
+.pdf{
+    background-color: #E23B3B;
+}
+.calender{
+    background: linear-gradient(to bottom , #1565ce , #1e3a8a);
+}
+.mail{
+    background: linear-gradient(to bottom , #1565ce , #1e3a8a);
+}
+.spotify{
+    background: linear-gradient(to bottom , #18a74a , #1cc557f3);
+}
+.link{
+    background: linear-gradient(to bottom , #ca17da , #e125cb);
+}
+.cli{
+    background-color: black;
+}
+.icon:hover{
+    transform: scale(1.35) translateY(-30%);
+   
+}
+
+.icon:hover + .icon,   // this will select the next sibling of the hovered icon and apply the transform to it
+.icon:has(+ .icon:hover){    // this will select the previous sibling of the hovered icon and apply the transform to it
+    transform:scale(1.2) translateY(-15%);
+}
